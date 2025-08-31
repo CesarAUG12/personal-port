@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-lang-pt="Cesar Augusto | Portfólio" data-lang-en="Cesar Augusto | Portfolio">Cesar Augusto | Portfólio
+    </title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@0.292.0/dist/umd/lucide.min.js"></script>
+
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <link rel="icon" type="image/svg+xml" href="img/bluedino.png" />
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body class="antialiased overflow-x-hidden" id="home">
+
+    <header class="sticky top-0 z-50 shadow-md" style="background-color: var(--card-bg-color); opacity: 0.9;">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- <div>
+                <a href="#home" class="text-2xl font-bold primary-text" data-lang-pt="Cesar Augusto"
+                    data-lang-en="Cesar Augusto">Cesar Augusto</a>
+            </div> -->
+            <div class="h-26 w-auto">
+                <!-- Logo para modo escuro -->
+                <a href="#home">
+                    <img src="img/bluedino.png" alt="Logo escura"
+                        class="h-28 w-auto  hover:scale-125 transition-transform duration-300" />
+                </a>
+
+            </div>
+
+            <div class="flex items-center space-x-4 md:space-x-6">
+                <ul class="hidden md:flex space-x-6 items-center">
+                    <li>
+                        <a href="#about"
+                            class="hover:underline hover:decoration-[var(--primary-color)] hover:underline-offset-4 transition-all"
+                            data-lang-pt="Sobre" data-lang-en="About">Sobre</a>
+                    </li>
+                    <li>
+                        <a href="#skills"
+                            class="hover:underline hover:decoration-[var(--primary-color)] hover:underline-offset-4 transition-all"
+                            data-lang-pt="Habilidades" data-lang-en="Skills">Habilidades</a>
+                    </li>
+                    <li>
+                        <a href="#experience"
+                            class="hover:underline hover:decoration-[var(--primary-color)] hover:underline-offset-4 transition-all"
+                            data-lang-pt="Experiência" data-lang-en="Experience">Experiência</a>
+                    </li>
+                    <li>
+                        <a href="#education"
+                            class="hover:underline hover:decoration-[var(--primary-color)] hover:underline-offset-4 transition-all"
+                            data-lang-pt="Formação" data-lang-en="Education">Formação</a>
+                    </li>
+                    <li>
+                        <a href="#projects"
+                            class="hover:underline hover:decoration-[var(--primary-color)] hover:underline-offset-4 transition-all"
+                            data-lang-pt="Projetos" data-lang-en="Projects">Projetos</a>
+                    </li>
+                    <li>
+                        <a href="#contact"
+                            class="hover:underline hover:decoration-[var(--primary-color)] hover:underline-offset-4 transition-all"
+                            data-lang-pt="Contato" data-lang-en="Contact">Contato</a>
+                    </li>
+                </ul>
+
+                <button id="theme-toggle"
+                    class="p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[var(--primary-color)] hover:text-blue-500 transition-colors"
+                    data-tooltip="Mudar Tema">
+                    <i id="icon-light" data-lucide="lamp" class="w-5 h-5 hidden dark:block "></i>
+                    <i id="icon-dark" data-lucide="lamp" class="w-5 h-5 block dark:hidden "></i>
+                </button>
+
+                <div class="relative">
+                    <button id="language-toggle"
+                        class="p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[var(--primary-color)] flex items-center"
+                        style="color: var(--icon-color);" data-tooltip="Mudar Idioma">
+                        <i data-lucide="globe-2" class="mr-1 hover:text-blue-500 transition-colors"></i>
+                        <span id="current-lang-text">PT</span>
+                    </button>
+                </div>
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-md focus:outline-none"
+                    style="color: var(--icon-color);">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden pb-3" style="background-color: var(--card-bg-color);">
+            <ul class="flex flex-col items-center space-y-3">
+                <li>
+                    <a href="#about"
+                        class="hover:underline hover:decoration-[var(--primary-color)] hover:underline-offset-4 transition-all"
+                        data-lang-pt="Sobre" data-lang-en="About">Sobre</a>
+                </li>
+                <li>
+                    <a href="#skills"
+                        class="hover:underline hover:decoration-[var(--primary-color)] hover:underline-offset-4 transition-all"
+                        data-lang-pt="Habilidades" data-lang-en="Skills">Habilidades</a>
+                </li>
+                <li>
+                    <a href="#experience"
+                        class="hover:underline hover:decoration-[var(--primary-color)] hover:underline-offset-4 transition-all"
+                        data-lang-pt="Experiência" data-lang-en="Experience">Experiência</a>
+                </li>
+                <li>
+                    <a href="#education"
+                        class="hover:underline hover:decoration-[var(--primary-color)] hover:underline-offset-4 transition-all"
+                        data-lang-pt="Formação" data-lang-en="Education">Formação</a>
+                </li>
+                <li>
+                    <a href="#projects"
+                        class="hover:underline hover:decoration-[var(--primary-color)] hover:underline-offset-4 transition-all"
+                        data-lang-pt="Projetos" data-lang-en="Projects">Projetos</a>
+                </li>
+                <li>
+                    <a href="#contact"
+                        class="hover:underline hover:decoration-[var(--primary-color)] hover:underline-offset-4 transition-all"
+                        data-lang-pt="Contato" data-lang-en="Contact">Contato</a>
+                </li>
+            </ul>
+        </div>
+
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+        <section id="hero" class="min-h-[70vh] flex flex-col md:flex-row items-center justify-between py-10 md:py-20">
+            <div class="md:w-1/2 text-center md:text-left mb-10 md:mb-0" data-aos="fade-right">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">
+                    <span data-lang-pt="Olá, eu sou" data-lang-en="Hi, I'm">Olá, eu sou</span>
+                    <span class="primary-text">Cesar Augusto</span>
+                </h1>
+                <h2 id="typed-subtitle" class="text-2xl md:text-3xl secondary-text mb-6 h-14 md:h-auto"
+                    data-lang-pt="Desenvolvedor Full-Stack" data-lang-en="Full-Stack Developer"></h2>
+                <p class="mb-8 text-lg leading-relaxed"
+                    data-lang-pt="Em um mundo em constante evolução, a tecnologia representa o elo entre a inovação e a transformação. Através do desenvolvimento de soluções inteligentes, podemos criar experiências digitais que aproximam pessoas, ampliam horizontes e moldam o futuro."
+                    data-lang-en="In a world in constant evolution, technology serves as the link between innovation and transformation. Through the development of intelligent solutions, we can create digital experiences that bring people together, expand horizons, and shape the future.">
+                    "Em um mundo em constante evolução, a tecnologia representa o elo entre a inovação e a
+                    transformação. Através do desenvolvimento de soluções inteligentes, podemos criar
+                    experiências digitais que aproximam pessoas, ampliam horizontes e moldam o futuro."
+                </p>
+                <a href="img/Currículo - Cesar Augusto.pdf"
+                    class="primary-button px-8 py-3 rounded-lg text-lg font-semibold transition-transform hover:scale-105"
+                    data-lang-pt="Download Currículo" data-lang-en="Download CV">Download Currículo</a>
+            </div>
+            <div class="md:w-1/2 flex justify-center" data-aos="fade-left" data-aos-delay="200">
+                <img src="img/image-removebg-preview (1).png" alt="Foto de Cesar Augusto"
+                    class="rounded-full w-64 h-64 md:w-80 md:h-80 object-cover shadow-xl border-4 border-[var(--primary-color)]">
+            </div>
+        </section>
+
+        <section id="about" class="py-16">
+            <h2 class="text-3xl font-bold text-center mb-2 primary-text" data-aos="fade-up" data-lang-pt="Sobre Mim"
+                data-lang-en="About Me">Sobre Mim</h2>
+            <div class="w-20 h-1 primary-bg mx-auto mb-12" data-aos="fade-up" data-aos-delay="100"></div>
+
+            <div class="max-w-3xl mx-auto card p-8 rounded-lg shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300"
+                data-aos="zoom-in-up">
+
+                <p class="text-lg leading-relaxed mb-4"
+                    data-lang-pt="Tenho 21 anos e sou apaixonado por tecnologia 💻. Minha jornada na programação começou em 2023, quando decidi mergulhar de cabeça no mundo do desenvolvimento web 🌐. Desde então, venho estudando por conta própria, desenvolvendo projetos 🚀 e me dedicando a aprender de verdade como a tecnologia pode transformar a vida das pessoas."
+                    data-lang-en="I'm 21 years old and passionate about technology 💻. My programming journey started in 2023 when I dove headfirst into the world of web development 🌐. Since then, I’ve been self-studying, building projects 🚀, and truly dedicating myself to learning how technology can transform lives.">
+                    Tenho 21 anos e sou apaixonado por tecnologia 💻. Minha jornada na programação começou em 2023,
+                    quando decidi mergulhar de cabeça no mundo do desenvolvimento web 🌐. Desde então, venho estudando
+                    por conta própria, desenvolvendo projetos 🚀 e me dedicando a aprender de verdade como a tecnologia
+                    pode transformar a vida das pessoas.
+                </p>
+
+                <p class="text-lg leading-relaxed mb-4"
+                    data-lang-pt="Atualmente curso Análise e Desenvolvimento de Sistemas 📚 e já atuei como aprendiz de TI, onde aprendi C# .NET, participei de projetos internos e tive meu primeiro contato com a rotina de uma equipe de desenvolvimento 👥. Com o tempo, fui me aprofundando no front-end, especialmente com React ⚛️, criando interfaces modernas, responsivas e com foco na experiência do usuário."
+                    data-lang-en="I'm currently studying Systems Analysis and Development 📚 and have already worked as an IT apprentice, where I learned C# .NET, participated in internal projects, and had my first experience with a development team 👥. Over time, I deepened my front-end skills, especially with React ⚛️, building modern, responsive interfaces with a focus on user experience.">
+                    Atualmente curso Análise e Desenvolvimento de Sistemas 📚 e já atuei como aprendiz de TI, onde
+                    aprendi C# .NET, participei de projetos internos e tive meu primeiro contato com a rotina de uma
+                    equipe de desenvolvimento 👥. Com o tempo, fui me aprofundando no front-end, especialmente com React
+                    ⚛️, criando interfaces modernas, responsivas e com foco na experiência do usuário.
+                </p>
+
+                <p class="text-lg leading-relaxed"
+                    data-lang-pt="Sou comunicativo , esforçado  e acredito em fazer por merecer. Gosto de aprender na prática, enfrentar desafios e evoluir com cada experiência 📈. Meu objetivo é continuar crescendo na área, contribuindo com soluções criativas e aprendendo com quem está ao meu lado 🤝. Sigo em busca de novas oportunidades para me desenvolver como profissional e impactar positivamente com meu trabalho 🌟."
+                    data-lang-en="I'm communicative , hardworking  and believe in earning things through effort. I enjoy learning through practice, facing challenges, and growing from every experience 📈. My goal is to keep evolving in tech, contributing creative solutions, and learning with those around me 🤝. I'm always looking for new opportunities to grow as a professional and make a positive impact through my work 🌟.">
+                    Sou comunicativo 🗣️, esforçado 💪 e acredito em fazer por merecer. Gosto de aprender na prática,
+                    enfrentar desafios e evoluir com cada experiência 📈. Meu objetivo é continuar crescendo na área,
+                    contribuindo com soluções criativas e aprendendo com quem está ao meu lado 🤝. Sigo em busca de
+                    novas oportunidades para me desenvolver como profissional e impactar positivamente com meu trabalho
+                    🌟.
+                </p>
+
+                <div class="flex justify-center gap-6 mt-6">
+                    <a href="https://www.linkedin.com/in/cesar-augusto-a56093233/" target="_blank"
+                        rel="noopener noreferrer" class="group" data-tooltip="LinkedIn">
+                        <i data-lucide="linkedin"
+                            class="w-6 h-6 text-[var(--icon-color)] group-hover:text-blue-500 transition-colors"></i>
+                    </a>
+                    <a href="https://github.com/CesarAUG12" target="_blank" rel="noopener noreferrer" class="group"
+                        data-tooltip="GitHub">
+                        <i data-lucide="github"
+                            class="w-6 h-6 text-[var(--icon-color)] group-hover:text-blue-500 transition-colors"></i>
+                    </a>
+                    <a href="https://www.instagram.com/cesar_utd/" target="_blank" rel="noopener noreferrer"
+                        class="group" data-tooltip="Instagram">
+                        <i data-lucide="instagram"
+                            class="w-6 h-6 text-[var(--icon-color)] group-hover:text-blue-500 transition-colors"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="skills" class="py-16">
+            <h2 class="text-3xl font-bold text-center mb-2 primary-text" data-aos="fade-up" data-lang-pt="Habilidades"
+                data-lang-en="Skills">
+                Habilidades
+            </h2>
+            <div class="w-20 h-1 primary-bg mx-auto mb-12" data-aos="fade-up" data-aos-delay="100"></div>
+
+            <div class="grid md:grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Front-End -->
+                <div class="card p-6 rounded-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+                    data-aos="fade-right" data-aos-offset="200">
+                    <h3 class="text-xl font-semibold mb-4" data-lang-pt="Front-End" data-lang-en="Front-End">
+                        Front-End
+                    </h3>
+                    <p class="text-sm leading-relaxed"
+                        data-lang-pt="Experiência na criação de interfaces modernas, responsivas e interativas utilizando HTML5, CSS3, JavaScript e frameworks como React, Angular e Vite, sempre focando na melhor experiência do usuário."
+                        data-lang-en="Experience in creating modern, responsive, and interactive interfaces using HTML5, CSS3, JavaScript, and frameworks like React, Angular, and Vite, always focusing on the best user experience.">
+                        Experiência na criação de interfaces modernas, responsivas e interativas utilizando
+                        HTML5, CSS3, JavaScript e frameworks como React, Angular e Vite, sempre focando na melhor
+                        experiência do usuário.
+                    </p>
+                </div>
+
+                <!-- Back-End -->
+                <div class="card p-6 rounded-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+                    data-aos="fade-up" data-aos-offset="200">
+                    <h3 class="text-xl font-semibold mb-4" data-lang-pt="Back-End" data-lang-en="Back-End">
+                        Back-End
+                    </h3>
+                    <p class="text-sm leading-relaxed"
+                        data-lang-pt="Conhecimento no desenvolvimento de APIs e aplicações server-side com Node.js, Express, Java e C# .NET, implementando boas práticas de código e estruturação de projetos."
+                        data-lang-en="Knowledge in developing APIs and server-side applications with Node.js, Express, Java, and C# .NET, implementing best coding practices and project structuring.">
+                        Conhecimento no desenvolvimento de APIs e aplicações server-side com
+                        Node.js, Express, Java e C# .NET, implementando boas práticas de código e estruturação de
+                        projetos.
+                    </p>
+                </div>
+
+                <!-- Banco de Dados -->
+                <div class="card p-6 rounded-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+                    data-aos="fade-left" data-aos-offset="200">
+                    <h3 class="text-xl font-semibold mb-4" data-lang-pt="Banco de Dados" data-lang-en="Databases">
+                        Banco de Dados
+                    </h3>
+                    <p class="text-sm leading-relaxed"
+                        data-lang-pt="Trabalho com bancos de dados como MongoDB e SQL Server, realizando modelagem, integração com aplicações e otimização de consultas."
+                        data-lang-en="Work with databases like MongoDB and SQL Server, performing modeling, application integration, and query optimization.">
+                        Trabalho com bancos de dados como MongoDB e SQL Server, realizando modelagem, integração com
+                        aplicações e otimização de consultas.
+                    </p>
+                </div>
+            </div>
+
+
+        </section>
+
+
+
+        <section id="experience" class="py-16">
+            <h2 class="text-3xl font-bold text-center mb-2 primary-text" data-aos="fade-up"
+                data-lang-pt="Experiência Profissional" data-lang-en="Professional Experience">Experiência Profissional
+            </h2>
+            <div class="w-20 h-1 primary-bg mx-auto mb-12" data-aos="fade-up" data-aos-delay="100"></div>
+
+            <!-- EX 1 -->
+            <div class="card p-8 rounded-lg shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300"
+                data-aos="zoom-in-up">
+                <div class="mb-6">
+                    <h3 class="text-2xl font-semibold" data-lang-pt="Estagiário de TI (Compliance)"
+                        data-lang-en="IT Intern (Compliance)">Estagiário de TI (Compliance)</h3>
+                    <h3 class="secondary-text text-sm mb-2 mt-2">
+                        <a href="https://www.saopaulofc.net/" target="_blank"
+                            class="hover:underline hover:text-[var(--primary-color)] flex items-center">
+                            <img src="img/sp.png" alt="SPFC logo" class="h-6 w-6 mr-3" />
+                            São Paulo Futebol Clube 🔗
+                        </a>
+                    </h3>
+
+                    <p class="secondary-text text-sm mb-2" data-lang-pt="jul/2025 - Atualmente"
+                        data-lang-en="Jul/2025 - Present">
+                    </p>
+
+                    <ul class="list-disc list-inside space-y-1 secondary-text">
+                        <li data-lang-pt="Atuo no setor de Riscos e Compliance, colaborando com a equipe de TI na identificação e resolução de problemas técnicos relacionados aos sistemas internos."
+                            data-lang-en="I work in the Risk and Compliance department, collaborating with the IT team to identify and resolve technical issues related to internal systems.">
+                            Atuo no setor de Riscos e Compliance, colaborando com a equipe de TI na identificação e
+                            resolução de problemas técnicos relacionados aos sistemas internos.
+                        </li>
+
+                        <li data-lang-pt="Colaboro com sugestões de melhorias em UI/UX, focando na usabilidade e na experiência dos usuários no portal interno (PIT)."
+                            data-lang-en="I contribute suggestions for UI/UX improvements, focusing on usability and user experience within the internal portal (PIT).">
+                            Colaboro com sugestões de melhorias em UI/UX, focando na usabilidade e na experiência dos
+                            usuários no portal interno (PIT).
+                        </li>
+
+                        <li data-lang-pt="Participo do monitoramento do novo sistema interno, sinalizando oportunidades de correção ou aperfeiçoamento."
+                            data-lang-en="I participate in monitoring the new internal system, highlighting opportunities for fixes or enhancements.">
+                            Participo do monitoramento do novo sistema interno, sinalizando oportunidades de correção ou
+                            aperfeiçoamento.
+                        </li>
+
+                        <li data-lang-pt="Integro o ambiente de desenvolvimento, adquirindo experiência prática com tecnologias e metodologias utilizadas no time."
+                            data-lang-en="I am part of the development environment, gaining hands-on experience with the technologies and methodologies used by the team.">
+                            Integro o ambiente de desenvolvimento, adquirindo experiência prática com tecnologias e
+                            metodologias utilizadas no time.
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+
+
+            <!-- Ex 2 -->
+            <div class="w-20 h-1 mx-auto mb-12" data-aos="fade-up" data-aos-delay="100"></div>
+            <div class="card p-8 rounded-lg shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300"
+                data-aos="zoom-in-up">
+                <div class="mb-6">
+                    <h3 class="text-2xl font-semibold" data-lang-pt="Desenvolvedor Full-Stack (Aprendiz)"
+                        data-lang-en="Full-Stack Developer (Apprentice)">Desenvolvedor Full-Stack</h3>
+                    <h3 class="secondary-text text-sm mb-2 mt-2">
+                        <a href="https://www.bcompany.com.br/" target="_blank"
+                            class="hover:underline hover:text-[var(--primary-color)] flex items-center">
+                            <img src="img/image.png" alt="Business Company logo" class="h-6 w-6 mr-3" />
+                            Business Company Tecnologia 🔗
+                        </a>
+                    </h3>
+                    <p class="secondary-text text-sm mb-2" data-lang-pt="jun/2023 - mar/2025, 1 ano e 10 meses"
+                        data-lang-en="2023/jun - 2025/mar, 1 year and 10 months">2023 -
+                        2024</p>
+                    <ul class="list-disc list-inside space-y-1 secondary-text">
+                        <li data-lang-pt="Desenvolvimento de aplicações com C# .NET e React como Aprendiz de TI."
+                            data-lang-en="Development of applications using C# .NET and React as an IT Apprentice.">
+                            Desenvolvimento de aplicações com C# .NET e React como Aprendiz de TI.
+                        </li>
+
+                        <li data-lang-pt="Criação de scrapers com C# para automação da coleta e processamento de dados."
+                            data-lang-en="Created scrapers using C# to automate data collection and processing.">
+                            Criação de scrapers com C# para automação da coleta e processamento de dados.
+                        </li>
+
+                        <li data-lang-pt="Execução de requisições automatizadas, extração e estruturação de informações."
+                            data-lang-en="Performed automated requests, data extraction, and structuring of information.">
+                            Execução de requisições automatizadas, extração e estruturação de informações.
+                        </li>
+
+                        <li data-lang-pt="Manipulação de APIs e tratamento de dados com foco em precisão e eficiência."
+                            data-lang-en="Handled APIs and data processing with a focus on accuracy and efficiency.">
+                            Manipulação de APIs e tratamento de dados com foco em precisão e eficiência.
+                        </li>
+
+                        <li data-lang-pt="Desenvolvimento de interfaces responsivas com React, priorizando a experiência do usuário."
+                            data-lang-en="Developed responsive interfaces with React, prioritizing user experience.">
+                            Desenvolvimento de interfaces responsivas com React, priorizando a experiência do usuário.
+                        </li>
+
+                        <li data-lang-pt="Implementação de modais interativos, botões personalizados e buscas filtradas."
+                            data-lang-en="Implemented interactive modals, custom buttons, and filtered search features.">
+                            Implementação de modais interativos, botões personalizados e buscas filtradas.
+                        </li>
+
+                        <li data-lang-pt="Integração de APIs para exibição de dados em tempo real nas aplicações."
+                            data-lang-en="Integrated APIs to display real-time data within applications.">
+                            Integração de APIs para exibição de dados em tempo real nas aplicações.
+                        </li>
+
+                        <li data-lang-pt="Utilização de Git e GitHub para controle de versão e colaboração em equipe."
+                            data-lang-en="Used Git and GitHub for version control and team collaboration.">
+                            Utilização de Git e GitHub para controle de versão e colaboração em equipe.
+                        </li>
+
+                        <li data-lang-pt="Vivência com criação de branches, resolução de conflitos e code reviews."
+                            data-lang-en="Experience with branch creation, conflict resolution, and code reviews.">
+                            Vivência com criação de branches, resolução de conflitos e code reviews.
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+
+        </section>
+
+
+        <section id="education" class="py-16">
+            <h2 class="text-3xl font-bold text-center mb-2 primary-text" data-aos="fade-up"
+                data-lang-pt="Formação Acadêmica" data-lang-en="Education">Formação Acadêmica</h2>
+            <div class="w-20 h-1 primary-bg mx-auto mb-12" data-aos="fade-up" data-aos-delay="100"></div>
+
+            <div class="card p-8 rounded-lg shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300"
+                data-aos="zoom-in-up">
+                <h3 class="text-xl font-semibold mb-2" data-lang-pt="Tecnólogo em Análise e Desenvolvimento de Sistemas"
+                    data-lang-en="Technologist in Systems Analysis and Development">
+                    Tecnólogo em Análise e Desenvolvimento de Sistemas
+                </h3>
+                <div class="flex items-center space-x-2 secondary-text mb-2">
+                    <a href="https://www.usjt.br/">
+                        <img src="img/universidade_sao_judas_logo.jpeg" alt="Logo São Judas"
+                            class="w-6 h-6 mr-1 object-contain" />
+                    </a>
+                    <p data-lang-pt="Universidade São Judas Tadeu" data-lang-en="São Judas Tadeu University">
+                        Universidade São Judas Tadeu
+                    </p>
+                </div>
+                <p class="secondary-text text-sm" data-lang-pt="Jan/2024 – Jun/2026 (Cursando)"
+                    data-lang-en="Jan/2024 – Jun/2026 (Ongoing)">
+                    Jan/2024 – Jun/2026 (Cursando)
+                </p>
+                <ul class="list-disc list-inside space-y-1 mt-4 secondary-text text-sm">
+                    <li data-lang-pt="Curso com foco prático, laboratórios modernos e projetos reais de mercado."
+                        data-lang-en="Hands-on course with modern labs and real-world projects.">
+                        Curso com foco prático, laboratórios modernos e projetos reais de mercado.
+                    </li>
+                    <li data-lang-pt="Formação para atuar com desenvolvimento de software, análise de sistemas e projetos de TI."
+                        data-lang-en="Training for software development, systems analysis, and IT projects.">
+                        Formação para atuar com desenvolvimento de software, análise de sistemas e projetos de TI.
+                    </li>
+                    <li data-lang-pt="Aprendizado em programação, banco de dados e segurança da informação."
+                        data-lang-en="Learning programming, databases, and information security.">
+                        Aprendizado em programação, banco de dados e segurança da informação.
+                    </li>
+                    <li data-lang-pt="Desenvolve habilidades como lógica, trabalho em equipe e resolução de problemas."
+                        data-lang-en="Develops skills like logic, teamwork, and problem-solving.">
+                        Desenvolve habilidades como lógica, trabalho em equipe e resolução de problemas.
+                    </li>
+                </ul>
+            </div>
+
+
+            <!-- Curso PROA -->
+            <div class="w-20 h-1 mx-auto mb-12" data-aos="fade-up" data-aos-delay="100"></div>
+            <div class="card p-8 rounded-lg shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300"
+                data-aos="zoom-in-up">
+                <h3 class="text-xl font-semibold mb-2" data-lang-pt="Curso Plataforma PROA"
+                    data-lang-en="PROA Platform Course">
+                    Curso Plataforma PROA
+                </h3>
+                <div class="flex items-center space-x-2 secondary-text mb-2">
+                    <a href="https://www.proa.org.br/">
+                        <img src="img/instituto_proa_logo.jpeg" alt="Logo Instituto PROA"
+                            class="w-6 h-6 mr-1 object-contain" />
+                    </a>
+                    <p data-lang-pt="Instituto PROA" data-lang-en="PROA Institute">
+                        Instituto PROA
+                    </p>
+                </div>
+                <p class="secondary-text text-sm" data-lang-pt="Concluído – Duração de 3 meses - 2022"
+                    data-lang-en="Completed – 3 month duration - 2022">
+                    Concluído – Duração de 3 meses
+                </p>
+                <ul class="list-disc list-inside secondary-text text-sm mt-2">
+                    <li class="secondary-text"
+                        data-lang-pt="Curso preparatório para o mercado de trabalho com módulos de Autoconhecimento, Projeto Profissional, Raciocínio Lógico e Comunicação."
+                        data-lang-en="Preparatory course for the job market with modules in Self-Knowledge, Professional Project, Logical Reasoning, and Communication.">
+                        Curso preparatório para o mercado de trabalho com módulos de Autoconhecimento, Projeto
+                        Profissional, Raciocínio Lógico e Comunicação.
+                    </li>
+                    <li data-lang-pt="Curso 100% gratuito e on-line" data-lang-en="100% free and online course">
+                        Curso 100% gratuito e on-line
+                    </li>
+                </ul>
+            </div>
+
+        </section>
+
+        <section id="projects" class="py-16">
+            <h2 class="text-3xl font-bold text-center mb-2 primary-text" data-aos="fade-up" data-lang-pt="Projetos"
+                data-lang-en="Projects">Projetos</h2>
+            <div class="w-20 h-1 primary-bg mx-auto mb-12" data-aos="fade-up" data-aos-delay="100"></div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+
+                <!-- Projeto 1 -->
+                <div class="card p-4 flex gap-4 items-center rounded-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+                    data-aos="zoom-in-up" data-aos-delay="50">
+                    <img src="img/twitter.png" alt="Projeto Twitter Clone" class="w-20 h-24 object-cover rounded">
+                    <div class="flex-1">
+                        <h4 class="font-semibold" data-lang-pt="Clone do Twitter" data-lang-en="Twitter Clone">Clone do
+                            Twitter</h4>
+                        <p class="secondary-text text-sm"
+                            data-lang-pt="Interface responsiva e funcionalidades básicas de um microblog usando React."
+                            data-lang-en="Responsive interface and basic microblog features built with React.">
+                            Interface responsiva e funcionalidades básicas de um microblog usando React.
+                        </p>
+                        <a href="https://github.com/CesarAUG12/Twitter" target="_blank"
+                            class="primary-text text-sm flex items-center gap-1 mt-2 hover:underline">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span data-lang-pt="Ver projeto" data-lang-en="View project">Ver projeto</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Projeto 2 -->
+                <div class="card p-4 flex gap-4 items-center rounded-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+                    data-aos="zoom-in-up" data-aos-delay="100">
+                    <img src="img/travel.png" alt="WebTravel" class="w-20 h-26 object-cover rounded-lg shadow-md">
+                    <div class="flex-1">
+                        <h4 class="font-semibold" data-lang-pt="WebTravel" data-lang-en="WebTravel">WebTravel</h4>
+                        <p class="secondary-text text-sm"
+                            data-lang-pt="Site de viagens com interface atraente e responsiva, ideal para explorar destinos turísticos."
+                            data-lang-en="Travel website with a clean and responsive interface, ideal for exploring tourist destinations.">
+                            Site de viagens com interface atraente e responsiva, ideal para explorar destinos
+                            turísticos.
+                        </p>
+                        <a href="https://dream-travel-cesar.netlify.app/" target="_blank"
+                            class="primary-text text-sm flex items-center gap-1 mt-2 hover:underline">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span data-lang-pt="Ver projeto" data-lang-en="View project">Ver projeto</span>
+                        </a>
+                    </div>
+                </div>
+
+
+                <!-- Projeto 3 -->
+                <div class="card p-4 flex gap-4 items-center rounded-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+                    data-aos="zoom-in-up" data-aos-delay="150">
+                    <img src="img/controlefinanças.jpg" alt="Controle Financeiro"
+                        class="w-21 h-20 object-cover rounded">
+                    <div class="flex-1">
+                        <h4 class="font-semibold" data-lang-pt="Controle Financeiro" data-lang-en="Finance Tracker">
+                            Controle Financeiro</h4>
+                        <p class="secondary-text text-sm"
+                            data-lang-pt="Sistema para registrar entradas e saídas financeiras com React."
+                            data-lang-en="System to manage financial income and expenses using React.">
+                            Sistema para registrar entradas e saídas financeiras com React.
+                        </p>
+                        <a href="https://github.com/CesarAUG12/Controle-Financeiro" target="_blank"
+                            class="primary-text text-sm flex items-center gap-1 mt-2 hover:underline">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span data-lang-pt="Ver projeto" data-lang-en="View project">Ver projeto</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Projeto 4 -->
+                <div class="card p-4 flex gap-4 items-center rounded-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
+                    data-aos="zoom-in-up" data-aos-delay="200">
+                    <img src="img/Mov.png" alt="MoviesLib" class="w-21 h-20 object-cover rounded-lg shadow-md">
+                    <div class="flex-1">
+                        <h4 class="font-semibold" data-lang-pt="MoviesLib" data-lang-en="MoviesLib">MoviesLib</h4>
+                        <p class="secondary-text text-sm"
+                            data-lang-pt="Site para pesquisa de filmes, utilizando API para exibir dados como sinopse, nota e pôster."
+                            data-lang-en="Movie search website using API to show synopsis, rating, and poster.">
+                            Site para pesquisa de filmes, utilizando API para exibir dados como sinopse, nota e pôster.
+                        </p>
+                        <a href="https://github.com/CesarAUG12/MoviesLib" target="_blank"
+                            class="primary-text text-sm flex items-center gap-1 mt-2 hover:underline">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span data-lang-pt="Ver projeto" data-lang-en="View project">Ver projeto</span>
+                        </a>
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+
+        <section id="contact" class="py-16">
+            <h2 class="text-3xl font-bold text-center mb-2 primary-text" data-aos="fade-up" data-lang-pt="Contato"
+                data-lang-en="Contact">Contato</h2>
+            <div class="w-20 h-1 primary-bg mx-auto mb-12" data-aos="fade-up" data-aos-delay="100"></div>
+
+            <div class="max-w-lg mx-auto card p-8 rounded-lg shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300"
+                data-aos="zoom-in-up">
+
+                <p class="text-center text-lg mb-8"
+                    data-lang-pt="Vamos construir algo incrível juntos! Entre em contato, Me mande uma mensagem ⬇️."
+                    data-lang-en="Let's build something amazing together! Get in touch, Send me a message ⬇️.">
+                    Vamos construir algo incrível juntos! Entre em contato, Me mande uma mensagem ⬇️.
+                </p>
+
+                <!-- Formulário -->
+                <form onsubmit="enviarMensagem(event)" class="space-y-4">
+                    <textarea id="msg" name="msg" placeholder="..." data-lang-pt="" data-lang-en="" required rows="4"
+                        class="w-full px-4 py-2 border border-[var(--border-color)] rounded focus:outline-none focus:ring-2 focus:ring-[var(--primary-color)] bg-transparent text-[var(--text-color)] resize-none"></textarea>
+
+                    <div class="flex justify-center">
+                        <button type="submit"
+                            class="primary-button px-6 py-2 rounded cursor-pointer transition-all hover:scale-105 flex items-center gap-2">
+                            <span data-lang-pt="WhatsApp" data-lang-en="WhatsApp">WhatsApp</span>
+                            <i data-lucide="send" class="w-5 h-5"></i>
+                        </button>
+                    </div>
+                </form>
+
+
+                <!-- Contatos adicionais -->
+                <div class="space-y-4 mt-8">
+                    <a href="mailto:cansouza1208@gmail.com" class="flex items-center group">
+                        <i data-lucide="mail"
+                            class="w-6 h-6 mr-3 icon-color group-hover:primary-text transition-colors group-hover:text-blue-500 transition-colors"></i>
+                        <span
+                            class="w-6 h-6 text-[var(--icon-color)] group-hover:text-blue-500 transition-colors">cansouza1208@gmail.com</span>
+                    </a>
+                    <!-- <a href="tel:+5511959227297" class="flex items-center group">
+                        <i data-lucide="phone"
+                            class="w-6 h-6 mr-3 icon-color group-hover:primary-text transition-colors"></i>
+                        <span class="group-hover:primary-text transition-colors">+55 (11) 95922-7297</span>
+                    </a> -->
+                    <a href="https://www.linkedin.com/in/cesar-augusto-a56093233/" target="_blank"
+                        rel="noopener noreferrer" class="flex items-center group">
+                        <i data-lucide="linkedin"
+                            class="w-6 h-6 mr-3 icon-color group-hover:primary-text transition-colors group-hover:text-blue-500 transition-colors"></i>
+                        <span class="w-6 h-6 text-[var(--icon-color)] group-hover:text-blue-500 transition-colors"
+                            data-lang-pt="LinkedIn" data-lang-en="LinkedIn">LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/CesarAUG12" target="_blank" rel="noopener noreferrer"
+                        class="flex items-center group">
+                        <i data-lucide="github"
+                            class="w-6 h-6 mr-3 icon-color group-hover:primary-text transition-colors group-hover:text-blue-500 transition-colors"></i>
+                        <span class="w-6 h-6 text-[var(--icon-color)] group-hover:text-blue-500 transition-colors"
+                            data-lang-pt="GitHub" data-lang-en="GitHub">GitHub</span>
+                    </a>
+                    <!-- <a href="https://www.instagram.com/cesar_utd/" target="_blank" rel="noopener noreferrer"
+                        class="flex items-center group">
+                        <i data-lucide="instagram"
+                            class="w-6 h-6 mr-3 icon-color group-hover:primary-text transition-colors group-hover:text-blue-500 transition-colors"></i>
+                        <span class="w-6 h-6 text-[var(--icon-color)] group-hover:text-blue-500 transition-colors"
+                            data-lang-pt="Instagram" data-lang-en="Instagram">Instagram</span>
+                    </a> -->
+                    <div class="flex items-center gap-2  text-sm mb-2">
+                        <i data-lucide="map-pin" class="w-6 h-6 text-[var(--icon-color)]"></i>
+                        <span>São Paulo, SP</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+    </main>
+
+    <footer class="border-t border-color py-8">
+        <div class="container mx-auto px-6 text-center secondary-text text-sm">
+            <p>&copy; <span id="current-year"></span> <span data-lang-pt="Cesar Augusto. Todos os direitos reservados."
+                    data-lang-en="Cesar Augusto. All rights reserved.">Cesar Augusto. Todos os direitos
+                    reservados.</span></p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="index.js" defer></script>
+</body>
+
+</html>
